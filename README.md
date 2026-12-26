@@ -50,7 +50,7 @@ it's older code that i posted on reddit to showcase.. so here is command list be
 ---
 ## how to install CLI screen-saver?
 
-the whole CLI screen saver is in demoCodes/main.cpp, so if you want to edit something - go there and edit it, then recompile it.
+the whole CLI screen saver is in src/cli.cpp, so if you want to edit something - go there and edit it, then recompile it.
 it's most customizable version i can get to make till now.
 
 <img src="src/1.gif" alt="xTree"/>
@@ -66,7 +66,7 @@ it's most customizable version i can get to make till now.
 execute the following command in your terminal:
 
 ```
-# 1. From the repo root (where demoCodes/ lives):
+# 1. From the repo root:
 chmod +x install.sh
 ./install.sh          # asks for your password once (installs to /usr/local/bin)
 
@@ -84,7 +84,7 @@ xTree
 as much i understand it support latest windows 10 and 11:
 
 ```
-REM From repo root (where demoCodes\main.cpp lives) or say the entry point of repo:
+REM From repo root or say the entry point of repo:
 install.bat
 
 REM Then open a NEW cmd / PowerShell window (PATH change needs restart)
