@@ -53,7 +53,7 @@ it's older code that i posted on reddit to showcase.. so here is command list be
 the whole CLI screen saver is in demoCodes/main.cpp, so if you want to edit something - go there and edit it, then recompile it.
 it's most customizable version i can get to make till now.
 
-<img src="src/ok.gif" alt="xTree"/>
+<img src="src/1.gif" alt="xTree"/>
 
 **how to activate it**: xTree
 
