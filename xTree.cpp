@@ -413,7 +413,6 @@ public:
 
     void clearAllLeds() {
         clearLeds();
-        render(); // Re-render the tree without any LEDs
     }
 
     void render() {
